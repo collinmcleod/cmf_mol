@@ -1,0 +1,23 @@
+ 
+Comparing files in /ihome/dhillier/clm224/cmfsource_r8//unix with those in  /ihome/dhillier/clm224/cmfsource/unix
+ 
+/ihome/dhillier/clm224/cmfsource_r8//unix/Makefile
+/ihome/dhillier/clm224/cmfsource_r8//unix/date_time.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/dir_acc_pars_gen.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/dir_delimiter.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/f01btf.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/f04ayf.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/gen_asci_open.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/set_line_buffering.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/term_io.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tst_mon.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tst_sec.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tst_tune.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune_hp.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune_intel.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune_osf.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune_osf_garb.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/tune_osf_old.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/verbose_info.f
+/ihome/dhillier/clm224/cmfsource_r8//unix/wr_pwd.f

@@ -1,0 +1,209 @@
+ 
+This program compares all Makefiles, Fortran files, and *.INC files
+in 2 CMFGEN directory structures. If one directory arguments is supplied,
+the comparison directory is taken as the pwd. Two directory arguments may
+also be supplied. Output is to Diff_sum. Diff_output is corrupted.
+ 
+/ihome/dhillier/hillier/cur_cmf
+ 
+ 
+This program compares .sh files in two directories
+If one directory arguments is supplied, the comparison directory is taken as the pwd
+Two directory arguments may also be supplied
+Output is to Diff_output
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./blas with those in  /ihome/dhillier/hillier/emu/cur_cmf/blas
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./disp with those in  /ihome/dhillier/hillier/emu/cur_cmf/disp
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./disp/subs with those in  /ihome/dhillier/hillier/emu/cur_cmf/disp/subs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./lpack with those in  /ihome/dhillier/hillier/emu/cur_cmf/lpack
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./lte_hydro with those in  /ihome/dhillier/hillier/emu/cur_cmf/lte_hydro
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./main with those in  /ihome/dhillier/hillier/emu/cur_cmf/main
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./misc with those in  /ihome/dhillier/hillier/emu/cur_cmf/misc
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/mod_subs with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/mod_subs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/gam_transport with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/gam_transport
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/subs with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/subs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/subs/auto with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/subs/auto
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/subs/chg with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/subs/chg
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/subs/two with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/subs/two
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./new_main/subs/non_therm with those in  /ihome/dhillier/hillier/emu/cur_cmf/new_main/subs/non_therm
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./newsubs with those in  /ihome/dhillier/hillier/emu/cur_cmf/newsubs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./obs with those in  /ihome/dhillier/hillier/emu/cur_cmf/obs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./pgplt with those in  /ihome/dhillier/hillier/emu/cur_cmf/pgplt
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./plane with those in  /ihome/dhillier/hillier/emu/cur_cmf/plane
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./spec_plt with those in  /ihome/dhillier/hillier/emu/cur_cmf/spec_plt
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./spec_plt/subs with those in  /ihome/dhillier/hillier/emu/cur_cmf/spec_plt/subs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./subs with those in  /ihome/dhillier/hillier/emu/cur_cmf/subs
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./subs/chg with those in  /ihome/dhillier/hillier/emu/cur_cmf/subs/chg
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./subs/two with those in  /ihome/dhillier/hillier/emu/cur_cmf/subs/two
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./stark with those in  /ihome/dhillier/hillier/emu/cur_cmf/stark
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./txt_files with those in  /ihome/dhillier/hillier/emu/cur_cmf/txt_files
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./tools with those in  /ihome/dhillier/hillier/emu/cur_cmf/tools
+ 
+ 
+This program compares Makefiles, fortran files, *.INC in two directories
+If one directory arguments is supplied, the comparison directory is taken
+as the pwd. Two directory arguments may also be supplied
+Output is to Diff_output
+Comparing files in ./unix with those in  /ihome/dhillier/hillier/emu/cur_cmf/unix
+ 

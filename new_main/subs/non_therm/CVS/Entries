@@ -1,0 +1,25 @@
+/Makefile/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/arnaud_cross.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/arnaud_cross_v3.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/bethe_approx.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/bethe_approx_v3.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/bethe_approx_v4.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/bethe_approx_v5.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/electron_non_therm_spec.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/get_lelec.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/intsigc.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/mod_non_therm.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/par_vec_sum.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/rd_nt_crosec_sclfac_v2.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/read_arnaud_ion_data.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/read_nt_omega_data.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/se_ba_non_therm.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/se_ba_non_therm_v2.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/set_xkt_array.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/total_bethe_rate.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/total_bethe_rate_v2.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/total_bethe_rate_v3.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/total_bethe_rate_v4.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/tst_set.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+/write_non_therm_v1.f90/1.1.1.1/Mon Jul 19 16:39:22 2021//
+D

@@ -1,0 +1,25 @@
+PROGRAM LOOP_TEST
+      IMPLICIT NONE
+
+      INTEGER N
+      INTEGER ND
+
+      ND=25
+
+      DO N=1,ND
+         WRITE(*,*) N
+      END DO
+
+      WRITE(*,*)
+
+      DO N=1,ND,5
+         WRITE(*,*) N
+      END DO
+
+      WRITE(*,*)
+
+      DO N=1,ND,10
+         WRITE(*,*) N
+      END DO
+
+      END PROGRAM LOOP_TEST

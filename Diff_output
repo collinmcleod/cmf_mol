@@ -1,0 +1,23 @@
+ 
+Comparing files in ./unix with those in  ../cmfsource/unix
+ 
+./unix/Makefile
+./unix/date_time.f
+./unix/dir_acc_pars_gen.f
+./unix/dir_delimiter.f
+./unix/f01btf.f
+./unix/f04ayf.f
+./unix/gen_asci_open.f
+./unix/set_line_buffering.f
+./unix/term_io.f
+./unix/tst_mon.f
+./unix/tst_sec.f
+./unix/tst_tune.f
+./unix/tune.f
+./unix/tune_hp.f
+./unix/tune_intel.f
+./unix/tune_osf.f
+./unix/tune_osf_garb.f
+./unix/tune_osf_old.f
+./unix/verbose_info.f
+./unix/wr_pwd.f
